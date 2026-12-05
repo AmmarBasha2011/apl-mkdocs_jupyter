@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_jupyter",
+  "package": "mkdocs-jupyter",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_jupyter — مكتبة mkdocs_jupyter للغة APL للغة APL",
+  "description": "مكتبة mkdocs_jupyter للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_jupyter.",
+  "entry": "mkdocs_jupyter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-jupyter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_jupyter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_jupyter"
+}
